@@ -14,3 +14,4 @@ consumes: {
     amount: 0.1
   }
 }
+category: production

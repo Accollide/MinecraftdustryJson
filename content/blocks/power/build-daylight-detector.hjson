@@ -1,6 +1,7 @@
 type: SolarGenerator
 powerProduction: 0.1
 name: Daylight Detector
+category: power
 buildVisibility: shown
 research: build-redstone-block
 requriements: [

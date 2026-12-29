@@ -1,4 +1,5 @@
 type: GenericCrafter
+category: production
 name: Nether Wart Farm
 drawer: {
   type: DrawMulti

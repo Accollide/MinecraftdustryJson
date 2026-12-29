@@ -8,3 +8,4 @@ requirements: [
   item-redstone/4
   item-cobblestone/8
 ]
+category: power

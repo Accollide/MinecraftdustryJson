@@ -5,7 +5,7 @@ itemDrop: item-cobblestone
 drawEdgeOut: false
 drawEdgeIn: false
 attributes: {
-  heat: 0.2
-  water: 0.4
-  sand: 1
+  heat: -0.8
+  water: -0.6
+  sand: 0
 }

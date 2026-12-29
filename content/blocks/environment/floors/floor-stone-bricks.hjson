@@ -5,7 +5,7 @@ drawEdgeOut: false
 drawEdgeIn: false
 
 attributes: {
-  heat: 0.4
-  water: 0.24
-  sand: 1.1
+  heat: -0.85
+  water: -0.8
+  sand: 0.15
 }

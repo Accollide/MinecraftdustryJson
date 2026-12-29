@@ -6,3 +6,4 @@ research: build-echest-sender
 requirements: [
   item-obsidian/24
 ]
+category: effect

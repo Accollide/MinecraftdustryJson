@@ -1,4 +1,5 @@
 type: MultiRecipeCrafter
+category: crafting
 recipes: [
   {
     input: [

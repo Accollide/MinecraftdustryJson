@@ -7,3 +7,4 @@ research: build-chest
 requirements: [
   item-obsidian/128
 ]
+category: effect

@@ -1,5 +1,6 @@
 type: MultiRecipeCrafter
 name: Cauldron
+category: crafting
 recipes: [
   {
     liquidIn: [

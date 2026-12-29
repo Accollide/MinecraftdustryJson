@@ -14,3 +14,4 @@ requirements: [
     item-iron/18
     item-cobblestone/256
 ]
+category: production

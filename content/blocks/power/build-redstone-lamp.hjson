@@ -1,6 +1,7 @@
 type: LightBlock
+category: power
 fogRadius: 30
-name: Torch
+name: Redstone Lamp
 topRegion: build-torch
 lightColor: ffdd50ff
 buildVisibility: shown

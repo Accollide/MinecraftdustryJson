@@ -6,7 +6,7 @@ itemDrop: item-obsidian
 drawEdgeOut: false
 drawEdgeIn: false
 attributes: {
-  heat: 0.8
-  water: 0.1
-  sand: 1
+  heat: -0.2
+  water: -0.9
+  sand: 0
 }
