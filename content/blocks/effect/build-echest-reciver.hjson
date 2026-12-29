@@ -1,0 +1,8 @@
+type: LandingPad
+size: 3
+consumeLiquidAmount: 0
+buildVisibility: shown
+research: build-echest-sender
+requirements: [
+  item-obsidian/24
+]

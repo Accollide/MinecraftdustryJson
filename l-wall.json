@@ -1,0 +1,8 @@
+type: StaticWall
+variants: 1
+buildVisibility: shown
+itemDrop: dp-planks
+attributes: {
+  sand: 1
+}
+mapColor: 74401fff

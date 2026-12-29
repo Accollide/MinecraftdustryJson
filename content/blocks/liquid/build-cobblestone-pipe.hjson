@@ -1,0 +1,11 @@
+type: Conduit
+name: cobblestone Trench
+leaks: true
+requirements: [
+  item-cobblestone/1
+]
+liquidCapacity: 2
+liquidPressure: 1
+botColor: 5c5c5c
+category: liquid
+research: pump-bucket

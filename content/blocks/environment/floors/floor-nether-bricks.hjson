@@ -1,0 +1,11 @@
+type: Floor
+name: Nether Bricks
+drawEdgeOut: false
+drawEdgeIn: false
+variants: 1
+
+attributes: {
+  heat: 0.95
+  water: 0.3
+  sand: 0.8
+}

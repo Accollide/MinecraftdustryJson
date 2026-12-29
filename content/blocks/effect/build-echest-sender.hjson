@@ -1,0 +1,9 @@
+type: LaunchPad
+size: 3
+name: Ender Chest (sender)
+buildVisibility: shown
+itemCapacity: 100
+research: build-chest
+requirements: [
+  item-obsidian/128
+]

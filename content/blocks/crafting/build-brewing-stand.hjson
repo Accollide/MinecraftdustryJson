@@ -1,0 +1,80 @@
+type: MultiRecipeCrafter
+recipes: [
+  {
+    input: [
+      minecraftdustry-item-nether-wart/1
+      minecraftdustry-item-blaze-powder/1
+    ]
+    liquidIn: [
+      {
+        amount: 0.1
+      }
+    ]
+    output: [
+      minecraftdustry-item-potion-decay/1
+    ]
+  }
+  {
+    input: [
+      minecraftdustry-item-nether-wart/1
+      minecraftdustry-item-blaze-powder/1
+    ]
+    liquidIn: [
+      {
+        amount: 0.1
+      }
+    ]
+    output: [
+      minecraftdustry-item-potion-harming/1
+    ]
+  }
+  {
+    input: [
+      minecraftdustry-item-nether-wart/1
+      minecraftdustry-item-blaze-powder/1
+    ]
+    liquidIn: [
+      {
+        amount: 0.1
+      }
+    ]
+    output: [
+      minecraftdustry-item-potion-poison/1
+    ]
+  }
+  {
+    input: [
+      minecraftdustry-item-nether-wart/1
+      minecraftdustry-item-blaze-powder/1
+    ]
+    liquidIn: [
+      {
+        amount: 0.1
+      }
+    ]
+    output: [
+      minecraftdustry-item-potion-slowness/1
+    ]
+  }
+  {
+    input: [
+      minecraftdustry-item-nether-wart/1
+      minecraftdustry-item-blaze-powder/1
+    ]
+    liquidIn: [
+      {
+        amount: 0.1
+      }
+    ]
+    output: [
+      minecraftdustry-item-potion-weakness/1
+    ]
+  }
+]
+buildVisibility: shown
+size: 2
+research: build-fletching-table
+requirements: [
+  item-cobblestone/9
+  item-blaze-powder/3
+]

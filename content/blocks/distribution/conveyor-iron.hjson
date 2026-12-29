@@ -1,0 +1,14 @@
+type: Conveyor
+name: Iron Conveyor
+catagory: distribution
+health: 100
+speed: 0.08
+//#research: 
+//#researchCostMultiplier: 1
+research: conveyor-wood
+junctionReplacement: build-junction-wood
+bridgeReplacement: build-iron-bridge
+buildVisibility: shown
+requirements: [
+  item-iron/1
+]

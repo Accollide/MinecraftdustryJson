@@ -1,0 +1,11 @@
+type: StatusEffect
+name: on fire
+effect: {
+  type: ParticleEffect
+  tex: minecraftdustry-shape-flame
+  particles: 1
+  length: 0
+}
+intervalDamageTime: 30
+intervalDamage: 10
+effectChance: 0.07

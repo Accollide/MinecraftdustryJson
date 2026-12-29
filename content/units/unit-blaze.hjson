@@ -1,0 +1,89 @@
+drawCell: false
+flying: true
+range: 70
+maxRange: 70
+parts: [
+  {
+    type: HaloPart
+    radius: 1.5
+    shapes: 4
+    sides: 4
+    haloRotateSpeed: 2
+    shapeRotation: 45
+    color: ffe900ff
+    haloRadius: 6
+    under: true
+    layerOffset: -3
+  }
+  {
+    type: HaloPart
+    radius: 1.5
+    shapes: 4
+    sides: 4
+    haloRotateSpeed: -1
+    shapeRotation: 45
+    color: ebd700ff
+    haloRadius: 5
+    under: true
+    layerOffset: -4
+  }
+  {
+    type: HaloPart
+    radius: 1.5
+    shapes: 4
+    sides: 4
+    haloRotateSpeed: 0.5
+    shapeRotation: 45
+    color: d8c500ff
+    haloRadius: 4
+    under: true
+    layerOffset: -3
+  }
+  {
+    type: EffectSpawnerPart
+    effect: {
+      type: ParticleEffect
+      length: 0
+      particles: 1
+      tex: minecraftdustry-shape-smoke
+      layer: 111
+      colorFrom: 000000ff
+      colorTo: 000000ff
+    }
+    progress: {
+      type: warmup
+      ops: [
+        {
+          op: curve
+          interp: one
+        }
+      ]
+    }
+    width: 11
+    height: 11
+    effectRandRot: 360
+  }
+]
+lowAltitude: true
+engineSize: 0
+shadowElevation: 0.1
+shadowElevationScl: 0.5
+weapons: [
+  {
+    alternate: false
+    x: 0
+    shoot: {
+      shots: 3
+      shotDelay: 10
+    }
+    reload: 250
+    inaccuracy: 12
+    bullet: {
+      damage: 50
+      incendAmount: 1
+      speed: 5
+      makeFire: true
+    }
+    mirror: false
+  }
+]

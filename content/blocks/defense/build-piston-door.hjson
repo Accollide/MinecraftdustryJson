@@ -1,0 +1,17 @@
+type: AutoDoor
+consumes: {
+  power: {
+    usage: 0.1
+  }
+}
+health: 680
+armor: 6
+buildVisibility: shown
+conductivePower: true
+size: 2
+requirements: [
+    item-iron/4
+    item-planks/4
+    item-cobblestone/12
+]
+research: wall-iron

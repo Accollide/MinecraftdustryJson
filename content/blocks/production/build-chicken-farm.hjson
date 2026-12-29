@@ -1,0 +1,9 @@
+type: AttributeCrafter
+attribute: water
+outputItem: item-feather/1
+buildVisibility: shown
+size: 2
+requirements: [
+  item-planks/24
+]
+research: build-axe-wood

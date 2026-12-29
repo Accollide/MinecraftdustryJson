@@ -1,0 +1,29 @@
+type: PowerTurret
+name: Diamond Sword
+category: turret
+buildVisibility: shown
+recoil: -15
+reload: 60
+drawer: {
+  type: DrawTurret
+  parts: [
+    {
+      type: RegionPart
+      suffix: -part
+      rotation: 45
+      y: 3
+    }
+  ]
+}
+research: sword-iron
+requirements: [
+  item-planks/2
+  item-diamond/6
+]
+range: 25
+consumesPower: false
+shootType: {
+  speed: 2
+  lifetime: 10
+  damage: 80
+}

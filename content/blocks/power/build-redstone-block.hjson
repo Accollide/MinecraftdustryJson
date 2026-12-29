@@ -1,0 +1,9 @@
+type: ConsumeGenerator
+name: Redstone Block
+requirements: [
+    item-redstone/24
+]
+research: redstone-wire
+
+powerProduction: 0.01666
+buildVisibility: shown

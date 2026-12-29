@@ -1,0 +1,10 @@
+type: Sorter
+inverted: true
+catagory: distribution
+
+buildVisibility: shown
+
+requirements: [
+  item-iron/3
+]
+research: build-underflow-iron

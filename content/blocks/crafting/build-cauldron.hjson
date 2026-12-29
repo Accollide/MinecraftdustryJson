@@ -1,0 +1,101 @@
+type: MultiRecipeCrafter
+name: Cauldron
+recipes: [
+  {
+    liquidIn: [
+      {
+        amount: 0.1
+      }
+    ]
+    input: [
+      minecraftdustry-item-potion-decay/1
+      minecraftdustry-item-arrow/4
+    ]
+    output: [
+      minecraftdustry-item-arrow-decay/4
+    ]
+  }
+  {
+    liquidIn: [
+      {
+        amount: 0.1
+      }
+    ]
+    input: [
+      minecraftdustry-item-potion-harming/1
+      minecraftdustry-item-arrow/4
+    ]
+    output: [
+      minecraftdustry-item-arrow-harming/4
+    ]
+  }
+  {
+    liquidIn: [
+      {
+        amount: 0.1
+      }
+    ]
+    input: [
+      minecraftdustry-item-potion-poison/1
+      minecraftdustry-item-arrow/4
+    ]
+    output: [
+      minecraftdustry-item-arrow-poison/4
+    ]
+  }
+  {
+    liquidIn: [
+      {
+        amount: 0.1
+      }
+    ]
+    input: [
+      minecraftdustry-item-potion-slowness/1
+      minecraftdustry-item-arrow/4
+    ]
+    output: [
+      minecraftdustry-item-arrow-slowness/4
+    ]
+  }
+  {
+    liquidIn: [
+      {
+        amount: 0.1
+      }
+    ]
+    input: [
+      minecraftdustry-item-potion-weakness/1
+      minecraftdustry-item-arrow/4
+    ]
+    output: [
+      minecraftdustry-item-arrow-weakness/4
+    ]
+  }
+]
+buildVisibility: shown
+size: 2
+drawer: {
+  type: DrawMulti
+  drawers: [
+    {}
+    {
+      type: DrawLiquidTile
+      drawLiquid: water
+    }
+    {
+      type: DrawBlockParts
+      parts: [
+        {
+          type: RegionPart
+          name: dp-build-cauldron-top
+          outline: false
+          layerOffset: 7
+        }
+      ]
+    }
+  ]
+}
+research: build-brewing-stand
+requirements: [
+  item-iron/21
+]

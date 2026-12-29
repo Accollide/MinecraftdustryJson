@@ -1,0 +1,293 @@
+type: ItemTurret
+name: Crossbow
+research: turret-bow
+ammoTypes: {
+  item-arrow: {
+    type: BasicBulletType
+    sprite: minecraftdustry-item-arrow
+    rotationOffset: 45
+    width: 10
+    height: 10
+    shrinkY: 0
+    speed: 6
+    pierce: true
+    pierceCap: 2
+    damage: 120
+    trailLength: 6
+    trailWidth: 1
+    trailColor: c3c3c3ff
+  }
+  item-enchanted-arrow: {
+   damage: 120
+   pierce: true
+   pierceCap: 4
+   lifetime: 60
+   speed: 6
+   type: BasicBulletType
+   sprite: minecraftdustry-item-enchanted-arrow
+   rotationOffset: 45
+   shootPattern: {
+    type: ShootSpread
+    shots: 3
+   }
+   shrinkY: 0
+   width: 10
+   height: 10
+   trailLength: 3
+   trailColor: e38fe5ff
+   trailWidth: 1
+   reloadMultiplier: 1.3
+  }
+  item-iron-arrow: {
+    
+
+type: BasicBulletType
+speed: 4
+damage: 190
+drawSize: 72
+pierce: true
+pierceCap: 2
+range: 240
+trailColor: 4a4a4aff
+trailLength: 12
+trailWidth: 1
+lightRadius: 20
+width: 10
+height: 10
+shrinkY: 0
+rotationOffset: 45
+sprite: minecraftdustry-item-iron-arrow
+
+  }
+
+}
+buildVisibility: shown
+size: 2
+drawer: {
+  type: DrawMulti
+  drawers: [
+    {
+      type: DrawTurret
+      parts: [
+        {
+          type: RegionPart
+          suffix: -reload1
+          rotation: -45
+          outline: false
+          xScl: 0
+          yScl: 0
+          moves: [
+            {
+              type: PartMove
+              progress: {
+                type: reload
+                ops: [
+                  {
+                    op: curve
+                    interp: linear
+                  }
+                  {
+                    op: compress
+                    start: 0.8
+                    end: -1
+                  }
+                ]
+              }
+              gx: 1
+              gy: 1
+            }
+          ]
+        }
+        {
+          type: RegionPart
+          suffix: -reload2
+          outline: false
+          rotation: -45
+          yScl: 0
+          xScl: 0
+          moves: [
+            {
+              progress: {
+                type: reload
+                ops: [
+                  {
+                    op: curve
+                    interp: linear
+                  }
+                  {
+                    op: compress
+                    start: 0.6
+                    end: -1
+                  }
+                ]
+              }
+              gx: 1
+              gy: 1
+            }
+            {
+              gx: -1
+              gy: -1
+              progress: {
+                type: reload
+                ops: [
+                  {
+                    op: curve
+                    interp: linear
+                  }
+                  {
+                    op: compress
+                    start: 0.8
+                    end: -1
+                  }
+                ]
+              }
+            }
+          ]
+        }
+        {
+          type: RegionPart
+          suffix: -reload3
+          outline: false
+          xScl: 0
+          yScl: 0
+          rotation: -45
+          moves: [
+            {
+              gx: 1
+              gy: 1
+              progress: {
+                type: reload
+                ops: [
+                  {
+                    op: curve
+                    interp: linear
+                  }
+                  {
+                    op: compress
+                    start: 0.4
+                    end: -1
+                  }
+                ]
+              }
+            }
+            {
+              gx: -1
+              gy: -1
+              progress: {
+                type: reload
+                ops: [
+                  {
+                    op: curve
+                    interp: linear
+                  }
+                  {
+                    op: compress
+                    start: 0.6
+                    end: -1
+                  }
+                ]
+              }
+            }
+          ]
+        }
+        {
+          type: RegionPart
+          rotation: -45
+          yScl: 0
+          xScl: 0
+          suffix: -reload4
+          outline: false
+          moves: [
+            {
+              gx: 1
+              gy: 1
+              progress: {
+                type: reload
+                ops: [
+                  {
+                    op: curve
+                    interp: linear
+                  }
+                  {
+                    op: compress
+                    start: 0.2
+                    end: -1
+                  }
+                ]
+              }
+            }
+            {
+              progress: {
+                type: reload
+                ops: [
+                  {
+                    op: curve
+                    interp: linear
+                  }
+                  {
+                    op: compress
+                    start: 0.4
+                    end: -1
+                  }
+                ]
+              }
+              gx: -1
+              gy: -1
+            }
+          ]
+        }
+        {
+          type: RegionPart
+          outline: false
+          yScl: 0
+          xScl: 0
+          rotation: -45
+          moves: [
+            {
+              progress: {
+                type: reload
+                ops: [
+                  {
+                    op: curve
+                    interp: linear
+                  }
+                  {
+                    op: compress
+                    start: -1
+                    end: -1
+                  }
+                ]
+              }
+              gx: 1
+              gy: 1
+            }
+            {
+              progress: {
+                type: reload
+                ops: [
+                  {
+                    op: curve
+                    interp: linear
+                  }
+                  {
+                    op: compress
+                    start: 0.2
+                    end: -1
+                  }
+                ]
+              }
+              gx: -1
+              gy: -1
+            }
+          ]
+          suffix: -reload5
+        }
+      ]
+    }
+  ]
+}
+reload: 150
+range: 200
+category: turret
+
+

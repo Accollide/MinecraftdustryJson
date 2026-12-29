@@ -1,0 +1,10 @@
+type: SolarGenerator
+powerProduction: 0.1
+name: Daylight Detector
+buildVisibility: shown
+research: build-redstone-block
+requriements: [
+  item-iron/8
+  item-redstone/4
+  item-planks/6
+]

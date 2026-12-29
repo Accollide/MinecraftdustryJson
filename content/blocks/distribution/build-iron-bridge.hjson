@@ -1,0 +1,5 @@
+type: BufferedItemBridge
+buildVisibility: shown
+name: Iron Bridge
+range: 3
+research: conveyor-iron

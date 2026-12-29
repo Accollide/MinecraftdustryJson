@@ -1,0 +1,10 @@
+type: OverflowGate
+inverted: true
+catagory: distribution
+
+buildVisibility: shown
+
+requirements: [
+  item-iron/2
+]
+research: build-sorter-iron

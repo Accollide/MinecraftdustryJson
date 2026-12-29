@@ -1,0 +1,4 @@
+type: OreBlock
+name: Coal Ore
+itemDrop: item-coal
+variants: 1

@@ -1,0 +1,10 @@
+type: ShockMine
+buildVisibility: shown
+category: effect
+health: 50
+baseExplosiveness: 50
+tileDamage: 200
+requirements: [
+  item-tnt/1
+]
+research: build-torch

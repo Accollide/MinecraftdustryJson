@@ -1,0 +1,6 @@
+type: router
+name: Wooden Router
+requirements: [
+    item-planks/4
+]
+research: junction-wood

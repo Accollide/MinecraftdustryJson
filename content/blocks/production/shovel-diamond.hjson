@@ -1,0 +1,27 @@
+type: Drill
+name: Diamond Shovel
+tier: 3
+category: production
+buildVisibility: shown
+size: 2
+drawMineItem: false
+blockedItems: [
+    item-coal
+    item-diamond
+    item-raw-iron
+    item-cobblestone
+    item-redstone
+]
+requirements:[
+    item-diamond/2
+    item-planks/4
+]
+consumes: {
+  liquid: {
+    liquid: water
+    amount: 0.08
+    optional: true
+  }
+}
+liquidBoostIntensity: 1.5
+research: shovel-iron

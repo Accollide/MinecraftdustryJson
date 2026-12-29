@@ -1,0 +1,19 @@
+type: WallCrafter
+name: Wooden Axe
+attribute: sand
+output: item-planks
+category: production
+buildVisibility: shown
+size: 2
+requirements:[
+    item-planks/16
+]
+consumes: {
+  liquid: {
+    liquid: water
+    amount: 0.03
+    optional: true
+  }
+}
+liquidBoostIntensity: 1.2
+research: core-bed

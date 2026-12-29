@@ -1,0 +1,9 @@
+type: OverflowGate
+inverted: false
+catagory: distribution
+
+buildVisibility: shown
+research: conveyor-iron
+requirements: [
+  item-iron/2
+]

@@ -1,0 +1,14 @@
+type: LightBlock
+fogRadius: 30
+name: Torch
+topRegion: build-torch
+lightColor: ffdd50ff
+buildVisibility: shown
+category: effect
+radius: 38
+requirements: [
+  item-coal/1
+  item-planks/1
+]
+buildTime: 20
+research: core-bed

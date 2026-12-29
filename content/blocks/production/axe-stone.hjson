@@ -1,0 +1,21 @@
+type: WallCrafter
+name: Stone Axe
+attribute: sand
+output: item-planks
+category: production
+buildVisibility: shown
+size: 2
+requirements:[
+  item-planks/4
+  item-cobblestone/6
+]
+consumes: {
+  liquid: {
+    liquid: water
+    amount: 0.08
+    optional: true
+  }
+}
+liquidBoostIntensity: 1.3
+research: axe-wood
+drillTime: 110

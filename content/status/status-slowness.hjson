@@ -1,0 +1,9 @@
+type: StatusEffect
+speedMultiplier: 0.5
+effect: {
+  type: ParticleEffect
+  particles: 2
+  tex: minecraftdustry-shape-particle
+  colorFrom: 656565ff
+  spin: 1
+}

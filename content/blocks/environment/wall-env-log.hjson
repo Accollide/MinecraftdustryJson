@@ -1,0 +1,8 @@
+type: StaticWall
+name: log
+variants: 1
+attribute: sand
+itemDrop: item-planks
+attributes: {
+  sand: 1
+}

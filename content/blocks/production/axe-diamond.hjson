@@ -1,0 +1,20 @@
+name: Diamond Axe
+type: WallCrafter
+output: item-planks
+category: production
+buildVisibility: shown
+size: 2
+requirements:[
+  item-diamond/6
+  item-planks/4
+]
+consumes: {
+  liquid: {
+    liquid: water
+    amount: 0.2
+    optional: true
+  }
+}
+liquidBoostIntensity: 1.6
+research: axe-iron
+drillTime: 50

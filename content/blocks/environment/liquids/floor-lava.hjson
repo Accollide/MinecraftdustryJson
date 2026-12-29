@@ -1,0 +1,14 @@
+type: Floor
+name: Lava
+speedMultiplier: 0.3
+variants: 1
+liquidDrop: liquid-lava
+isLiquid: true
+drownTime: 500
+cacheLayer: slag
+overlayAlpha: 0.2
+liquidMultiplier: 0.8
+albedo: 0.2
+fillsTile: true
+supportsOverlay: true
+

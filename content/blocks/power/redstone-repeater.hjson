@@ -1,0 +1,10 @@
+type: BeamNode
+range: 2
+name: Redstone Repeater
+buildVisibility: shown
+laserColor2: b10000ff
+research: redstone-wire
+requirements: [
+  item-redstone/4
+  item-cobblestone/8
+]

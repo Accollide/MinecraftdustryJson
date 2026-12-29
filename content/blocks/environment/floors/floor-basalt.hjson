@@ -1,0 +1,6 @@
+type: Floor
+name: Stone
+variants: 1
+itemDrop: item-cobblestone
+drawEdgeOut: false
+drawEdgeIn: false

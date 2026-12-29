@@ -1,0 +1,8 @@
+type: Pump
+buildVisibility: shown
+name: Bucket
+requirements: [
+  item-iron/3
+]
+category: liquid
+research: core-bed

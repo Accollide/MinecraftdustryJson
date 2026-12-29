@@ -1,0 +1,9 @@
+type: Sorter
+inverted: false
+catagory: distribution
+
+buildVisibility: shown
+research: build-overflow-iron
+requirements: [
+  item-iron/3
+]

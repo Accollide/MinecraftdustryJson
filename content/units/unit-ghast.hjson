@@ -1,0 +1,55 @@
+flying: true
+name: Ghast
+strafePenalty: 1
+range: 100
+range: 180
+maxRange: 180
+health: 100
+weapons: [
+  {
+    reload: 180
+    inaccuracy: 3
+    x: 0
+    y: 3
+    bullet: {
+      type: BasicBulletType
+      sprite: minecraftdustry-shape-fire-charge
+      speed: 4
+      shrinkY: 0
+      width: 10
+      height: 10
+      damage: 60
+      splashDamageRadius: 40
+      splashDamage: 170
+      parts: [
+        {
+          type: EffectSpawnerPart
+          effect: {
+            type: ParticleEffect
+            length: 10
+            particles: 3
+            colorFrom: ff9800ff
+          }
+          width: 5
+          y: 5
+          effectChance: 1
+          effectInterval: 0
+          progress: {
+            type: warmup
+            ops: [
+              {
+                op: curve
+                interp: one
+              }
+            ]
+          }
+        }
+      ]
+      lifetime: 80
+    }
+  }
+]
+drawBuildBeam: false
+drawMineBeam: false
+drawCell: false
+hitSize: 25

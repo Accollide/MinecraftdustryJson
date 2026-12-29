@@ -1,0 +1,4 @@
+type: OreBlock
+name: Iron Ore
+itemDrop: item-raw-iron
+variants: 1

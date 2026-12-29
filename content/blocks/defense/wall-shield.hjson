@@ -1,0 +1,13 @@
+type: Wall
+size: 2
+chanceDeflect: 5
+health: 990
+armor: 4
+requirements: [
+  item-iron/3
+  item-planks/24
+]
+flashHit: true
+buildVisibility: shown
+flashColor: 945500ff
+research: wall-iron

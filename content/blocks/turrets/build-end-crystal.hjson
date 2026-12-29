@@ -1,0 +1,5 @@
+type: RepairTurret
+buildVisibility: shown
+laserColor: 862991ff
+repairRadius: 200
+name: End Crystal

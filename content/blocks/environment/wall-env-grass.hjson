@@ -1,0 +1,4 @@
+type: StaticWall
+name: Crimson Stem
+variants: 1
+attribute: sand

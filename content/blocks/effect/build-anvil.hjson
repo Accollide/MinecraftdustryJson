@@ -1,0 +1,15 @@
+type: RegenProjector
+size: 2
+name: Anvil
+buildVisibility: shown
+healPercent: 0.018
+consumes: {
+  items: {
+    items: [
+      minecraftdustry-item-iron/1
+    ]
+  }
+}
+category: effect
+optionalUseTime: 60
+research: build-torch

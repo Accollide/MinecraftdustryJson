@@ -1,0 +1,14 @@
+type: Floor
+name: Water
+speedMultiplier: 0.8
+variants: 1
+liquidDrop: water
+isLiquid: true
+drownTime: 1200
+cacheLayer: water
+overlayAlpha: 0.2
+liquidMultiplier: 0.8
+albedo: 0.2
+fillsTile: true
+supportsOverlay: true
+

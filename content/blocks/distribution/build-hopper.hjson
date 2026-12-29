@@ -1,0 +1,9 @@
+type: Unloader
+catagory: distribution
+health: 70
+speed: 1
+buildVisibility: shown
+requirements: [
+  item-iron/8
+]
+research: build-chest

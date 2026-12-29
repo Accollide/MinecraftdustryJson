@@ -1,0 +1,32 @@
+drawBuildBeam: false
+name: Zombie Piglin
+drawMineBeam: false
+drawCell: false
+drawItems: false
+drawShields: false
+type: mech
+speed: 0.3
+hitSize: 10
+weapons: [
+  {
+    x: 0
+    reload: 50
+    bullet: {
+      lifetime: 8
+      damage: 60
+      speed: 2
+      backColor: f9c17a00
+      frontColor: fff8e800
+      shootEffect: {
+        type: ParticleEffect
+        particles: 0
+      }
+      despawnEffect: {
+        type: ParticleEffect
+        particles: 0
+      }
+    }
+  }
+]
+health: 200
+armor: 2

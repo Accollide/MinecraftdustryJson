@@ -1,0 +1,35 @@
+type: MultiRecipeCrafter
+name: Crafting Table
+size: 2
+buildVisibility: shown
+category: crafting
+recipes: [
+  {
+    input: [
+      item-sand/4
+      item-gunpowder/5
+    ]
+    output: [
+      item-tnt/1
+    ]
+  }
+  {
+    input: [
+      item-planks/2
+      item-feather/1
+      item-flint/1
+    ]
+    output: [
+      item-arrow/4
+    ]
+  }
+  {
+    input: [
+      item-gravel/3
+    ]
+    output: [
+      item-flint/2
+    ]
+  }
+]
+research: core-bed

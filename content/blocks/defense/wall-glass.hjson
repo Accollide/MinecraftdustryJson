@@ -1,0 +1,9 @@
+type: Wall
+size: 1
+buildVisibility: shown
+category: defense
+name: Glass Wall
+requirements:[
+    item-cobblestone/8
+]
+research: wall-wood

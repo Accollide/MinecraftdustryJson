@@ -1,0 +1,8 @@
+type: LiquidRouter
+name: Iron Liquid Router
+buildVisibility: shown
+requirements: [
+  item-iron/6
+]
+category: liquid
+research: build-cobblestone-pipe

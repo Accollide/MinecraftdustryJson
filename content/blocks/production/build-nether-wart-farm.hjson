@@ -1,0 +1,118 @@
+type: GenericCrafter
+name: Nether Wart Farm
+drawer: {
+  type: DrawMulti
+  drawers: [
+    {}
+    {
+      type: DrawBlockParts
+      parts: [
+        {
+          type: RegionPart
+          suffix: -crop-stage1
+          moves: [
+            {
+              gx: 1.1
+              gy: 1.1
+              progress: {
+                type: reload
+                ops: [
+                  {
+                    op: curve
+                    interp: linear
+                  }
+                  {
+                    op: compress
+                    start: 0.66
+                    end: -1
+                  }
+                ]
+              }
+            }
+          ]
+          rotation: 90
+          xScl: 0
+          yScl: 0
+        }
+        {
+          type: RegionPart
+          suffix: -crop-stage2
+          moves: [
+            {
+              gx: 1.1
+              gy: 1.1
+              progress: {
+                type: reload
+                ops: [
+                  {
+                    op: curve
+                    interp: linear
+                  }
+                  {
+                    op: compress
+                    start: 0.33
+                    end: -1
+                  }
+                ]
+              }
+            }
+            {
+              progress: {
+                type: reload
+                ops: [
+                  {
+                    op: curve
+                    interp: linear
+                  }
+                  {
+                    op: compress
+                    start: 0.66
+                    end: -1
+                  }
+                ]
+              }
+              gx: -1
+              gy: -1
+            }
+          ]
+          rotation: 90
+          xScl: 0
+          yScl: 0
+        }
+        {
+          type: RegionPart
+          suffix: -crop-stage3
+          moves: [
+            {
+              gx: -1.1
+              gy: -1.1
+              progress: {
+                type: reload
+                ops: [
+                  {
+                    op: curve
+                    interp: linear
+                  }
+                  {
+                    op: compress
+                    start: 0.33
+                    end: -1
+                  }
+                ]
+              }
+            }
+          ]
+          rotation: 90
+          xScl: 1.1
+          yScl: 1.1
+        }
+      ]
+    }
+  ]
+}
+buildVisibility: shown
+craftTime: 1200
+outputItems: [
+  item-nether-wart/4
+]
+hasShadow: false

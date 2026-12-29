@@ -1,0 +1,12 @@
+type: Floor
+name: Obsidian Floor
+variants: 1
+
+itemDrop: item-obsidian
+drawEdgeOut: false
+drawEdgeIn: false
+attributes: {
+  heat: 0.8
+  water: 0.1
+  sand: 1
+}

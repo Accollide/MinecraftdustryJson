@@ -1,0 +1,4 @@
+name: Coal
+flammability: 0.5
+hardness: 1
+research: item-cobblestone

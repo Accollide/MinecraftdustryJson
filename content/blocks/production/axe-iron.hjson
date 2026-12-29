@@ -1,0 +1,21 @@
+name: Iron Axe
+type: WallCrafter
+size: 2
+output: item-planks
+buildVisibility: shown
+category: production
+attribute: sand
+requirements: [
+	item-planks/4
+	item-iron/6
+]
+consumes: {
+  liquid: {
+    liquid: water
+    amount: 0.1
+    optional: true
+  }
+}
+liquidBoostIntensity: 1.45
+research: axe-stone
+drillTime: 80

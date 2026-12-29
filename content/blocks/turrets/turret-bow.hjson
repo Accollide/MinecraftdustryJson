@@ -1,0 +1,327 @@
+type: ItemTurret
+name: bow
+range: 200
+drawer: {
+  type: DrawTurret
+  parts: [
+    {
+      type: RegionPart
+      yScl: 0
+      xScl: 0
+      suffix: -load1
+      rotation: -45
+      moves: [
+        {
+          progress: {
+            type: charge
+            ops: [
+              {
+                op: curve
+                interp: linear
+              }
+              {
+                op: compress
+                start: -1
+                end: -1
+              }
+            ]
+          }
+          gx: 1
+          gy: 1
+        }
+        {
+          progress: {
+            type: charge
+            ops: [
+              {
+                op: curve
+                interp: linear
+              }
+              {
+                op: compress
+                start: 0.25
+                end: -1
+              }
+            ]
+          }
+          gx: -1
+          gy: -1
+        }
+      ]
+      outline: false
+    }
+    {
+      type: RegionPart
+      suffix: -load2
+      yScl: 0
+      xScl: 0
+      rotation: -45
+      outline: false
+      moves: [
+        {
+          gx: 1
+          gy: 1
+          progress: {
+            type: charge
+            ops: [
+              {
+                op: curve
+                interp: linear
+              }
+              {
+                op: compress
+                start: 0.25
+                end: -1
+              }
+            ]
+          }
+        }
+        {
+          gx: -1
+          gy: -1
+          progress: {
+            type: charge
+            ops: [
+              {
+                op: curve
+                interp: linear
+              }
+              {
+                op: compress
+                start: 0.5
+                end: -1
+              }
+            ]
+          }
+        }
+      ]
+    }
+    {
+      type: RegionPart
+      suffix: -load3
+      yScl: 0
+      xScl: 0
+      outline: false
+      rotation: -45
+      moves: [
+        {
+          gx: 1
+          gy: 1
+          progress: {
+            type: charge
+            ops: [
+              {
+                op: curve
+                interp: linear
+              }
+              {
+                op: compress
+                start: 0.5
+                end: -1
+              }
+            ]
+          }
+        }
+        {
+          progress: {
+            type: charge
+            ops: [
+              {
+                op: curve
+                interp: linear
+              }
+              {
+                op: compress
+                start: 0.75
+                end: -1
+              }
+            ]
+          }
+          gx: -1
+          gy: -1
+        }
+      ]
+    }
+    {
+      type: RegionPart
+      outline: false
+      yScl: 0
+      xScl: 0
+      moves: [
+        {
+          progress: {
+            type: charge
+            ops: [
+              {
+                op: curve
+                interp: linear
+              }
+              {
+                op: compress
+                start: 0.75
+                end: -1
+              }
+            ]
+          }
+          gx: 1
+          gy: 1
+        }
+        {
+          progress: {
+            type: charge
+            ops: [
+              {
+                op: curve
+                interp: linear
+              }
+              {
+                op: compress
+                start: 1
+                end: -1
+              }
+            ]
+          }
+          gx: -1
+          gy: -1
+        }
+      ]
+      rotation: -45
+      suffix: -load4
+    }
+  ]
+}
+ammoTypes: {
+  item-arrow: {
+    speed: 6
+    damage: 80
+    type: BasicBulletType
+    sprite: minecraftdustry-item-arrow
+    width: 15
+    height: 15
+    shrinkY: 0
+    rotationOffset: 45
+    trailLength: 6
+    trailColor: dadadaff
+  }
+  item-arrow-harming: {
+    type: BasicBulletType
+    speed: 6
+    damage: 120
+    drawSize: 72
+    range: 240
+    trailColor: 503232ff
+    trailLength: 6
+    lightRadius: 20
+    width: 15
+    height: 15
+    shrinkY: 0
+    rotationOffset: 45
+    sprite: minecraftdustry-item-arrow-harming
+    pierceArmor: true
+  }
+  item-arrow-slowness: {
+    type: BasicBulletType
+    speed: 6
+    damage: 80
+    drawSize: 72
+    range: 240
+    trailColor: 61769bff
+    trailLength: 6
+    lightRadius: 20
+    width: 15
+    height: 15
+    shrinkY: 0
+    rotationOffset: 45
+    sprite: minecraftdustry-item-arrow-slowness
+    status: minecraftdustry-status-slowness
+  }
+  item-arrow-weakness: {
+    type: BasicBulletType
+    speed: 6
+    damage: 80
+    drawSize: 72
+    range: 240
+    trailColor: "#dadadaff"
+    trailLength: 6
+    lightRadius: 20
+    width: 15
+    height: 15
+    shrinkY: 0
+    rotationOffset: 45
+    sprite: minecraftdustry-item-arrow-weakness
+    status: minecraftdustry-status-weakness
+  }
+  item-enchanted-arrow: {
+    type: BasicBulletType
+    speed: 8
+    damage: 280
+    drawSize: 72
+    range: 240
+    trailColor: df82c1ff
+    trailLength: 12
+    lightRadius: 20
+    width: 15
+    height: 15
+    shrinkY: 0
+    rotationOffset: 45
+    sprite: minecraftdustry-item-arrow-enchanted
+    impact: true
+    knockback: 9
+  }
+  item-iron-arrow: {
+    type: BasicBulletType
+    speed: 6
+    damage: 120
+    drawSize: 72
+    range: 240
+    trailColor: 4b4b4bff
+    trailLength: 6
+    lightningType: damageLightning
+    lightRadius: 20
+    width: 15
+    height: 15
+    shrinkY: 0
+    rotationOffset: 45
+    sprite: minecraftdustry-item-iron-arrow
+    impact: true
+    knockback: 4
+  }
+  item-diamond-arrow: {
+    type: BasicBulletType
+    speed: 6.5
+    damage: 180
+    drawSize: 72
+    range: 240
+    trailColor: 00c0daff
+    trailLength: 9
+    lightningType: damageLightning
+    lightRadius: 20
+    width: 15
+    height: 15
+    shrinkY: 0
+    rotationOffset: 45
+    sprite: minecraftdustry-item-diamond-arrow
+    status: minecraftdustry-status-slowness
+    statusDuration: 30
+  }
+}
+buildVisibility: shown
+category: turret
+reload: 100
+requirements: [
+  item-planks/16
+  
+]
+reloadWhileCharging: false
+shoot: {
+  firstShotDelay: 100
+}
+size: 2
+range: 180
+
+
+
+
+
+
+research: core-bed

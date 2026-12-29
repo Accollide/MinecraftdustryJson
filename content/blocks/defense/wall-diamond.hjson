@@ -1,0 +1,11 @@
+type: Wall
+size: 1
+health: 970
+armor: 12
+buildVisibility: shown
+category: defense
+name: Diamond Wall
+requirements:[
+  item-diamond/8
+]
+research: wall-iron

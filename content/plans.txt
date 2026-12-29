@@ -1,0 +1,119 @@
+Unts::
+
+mech (walker) units:
+--------------------
+
+t1: Rival
+
+t2: Raider
+
+t3: Riot
+
+t4: Revolt
+
+t5: Rampage
+
+Note: Mech units all start with 'R'
+
+tank units:
+-----------
+
+t1: Chisel
+
+t2: ???
+
+t3: Hammer
+
+t4: Anvil
+
+t5: Rook
+
+To Do: Find name for t2 tank. Temporary name "Driver" is assigned.
+
+
+Scout units:
+------------
+
+t1: Dart
+
+t2:
+
+t3:
+
+t4:
+
+t5:
+
+Note: scout units are technecly tanks for tread purposes
+
+Naval Units:
+------------
+
+t1: Piranha
+
+t2: Barracuda
+
+t3:
+
+t4:
+
+t5:
+
+Legs Units:
+------------
+
+t1: Fang
+
+t2:
+
+t3:
+
+t4:
+
+t5:
+
+
+Air Support:
+------------
+
+t1:
+
+t2: Rally
+Note: Rally gives buffs to nearby allies
+t3: Remedy
+
+t4: Reviver
+
+t5: Aegis
+Note: Aegis has both force shield and Aegires ability
+
+Ground Support:
+---------------
+
+t1:
+
+t2:
+
+t3:
+
+t4:
+
+t5: 
+
+
+
+
+	In general, walker units are powerful, but die quickly. They will need other units to protect them. They pretty
+much need to be escorted everywhere. However, Tank units are, in effect, tanks. High health and defense at the cost of
+firepower. Tank units have low firepower and low range, in addition to being slow. Many of the tank units have defensive
+abilities such as the arc-shield. Scout units are fast but weak, both in health and raw firepower. However they do excel at
+disrupting supply chains and breaking power. They often have ways to hit behind defenses. Medium range.
+
+	The idea is to send multiple different types of units together that make up for each others
+weaknesses rather than stack only one kind of unit.
+
+
+
+
+
+

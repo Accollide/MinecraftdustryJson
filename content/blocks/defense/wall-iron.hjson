@@ -1,0 +1,11 @@
+type: Wall
+size: 1
+health: 600
+armor: 3
+buildVisibility: shown
+category: defense
+name: Iron Wall
+requirements:[
+    item-iron/8
+]
+research: wall-cobblestone

@@ -1,0 +1,13 @@
+type: Floor
+name: Gravel
+variants: 1
+itemDrop: item-gravel
+
+drawEdgeOut: false
+drawEdgeIn: false
+
+attributes: {
+  heat: 0.2
+  water: 0.8
+  sand: 0.4
+}

@@ -1,0 +1,11 @@
+type: Wall
+size: 1
+buildVisibility: shown
+health: 360
+armor: 1
+category: defense
+name: Cobblestone Wall
+requirements:[
+    item-cobblestone/4
+]
+research: wall-wood

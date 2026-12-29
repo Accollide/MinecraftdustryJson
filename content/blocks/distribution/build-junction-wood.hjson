@@ -1,0 +1,12 @@
+type: junction
+name: Wooden Junction
+catagory: distribution
+health: 30
+speed: 0.09
+//#research: 
+//#researchCostMultiplier: 1
+//#junctionReplacement: junction-zinc
+buildVisibility: shown
+requirements: [
+  item-planks/4
+]

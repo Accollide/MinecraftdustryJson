@@ -1,0 +1,11 @@
+type: Wall
+size: 1
+health: 1650
+armor: 20
+buildVisibility: shown
+category: defense
+name: Obsidian Wall
+requirements:[
+    item-obsidian/8
+]
+research: wall-diamond

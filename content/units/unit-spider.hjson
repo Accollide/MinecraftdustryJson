@@ -1,0 +1,35 @@
+name: spider
+type: legs
+legCount: 8
+legStraightness: 0.6
+baseLegStraightness: 0.8
+legBaseOffset: 3
+legForwardScl: 3
+legLength: 12
+legContinuousMove: true
+speed: 0.9
+drawBuildBeam: false
+drawMineBeam: false
+drawCell: false
+weapons: [
+  {
+    x: 0
+    reload: 50
+    bullet: {
+      lifetime: 8
+      damage: 20
+      speed: 2
+      backColor: f9c17a00
+      frontColor: fff8e800
+      shootEffect: {
+        type: ParticleEffect
+        particles: 0
+      }
+      despawnEffect: {
+        type: ParticleEffect
+        particles: 0
+      }
+    }
+  }
+]
+health: 160

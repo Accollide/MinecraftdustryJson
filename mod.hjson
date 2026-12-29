@@ -1,0 +1,8 @@
+name: "minecraftdustry"
+displayName: "Minecraftdustry"
+description: "Minecraft, but in mindustry"
+author: "echo"
+minGameVersion: "136"
+version: "0.1"
+hideBrowser: true
+dependencies: ["hjsonpp"]

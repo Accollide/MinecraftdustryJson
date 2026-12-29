@@ -1,0 +1,11 @@
+type: Floor
+name: Iron Floor
+drawEdgeOut: false
+drawEdgeIn: false
+variants: 1
+
+attributes: {
+  heat: 0
+  water: 0
+  sand: 0.2
+}

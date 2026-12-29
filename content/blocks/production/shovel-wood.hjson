@@ -1,0 +1,26 @@
+type: Drill
+name: Wooden Shovel
+tier: 0
+category: production
+buildVisibility: shown
+size: 2
+drawMineItem: false
+blockedItems: [
+    item-coal
+    item-diamond
+    item-raw-iron
+    item-cobblestone
+    item-redstone
+]
+requirements:[
+    item-planks/6
+]
+consumes: {
+  liquid: {
+    liquid: water
+    amount: 0.08
+    optional: true
+  }
+}
+liquidBoostIntensity: 1.5
+research: axe-wood

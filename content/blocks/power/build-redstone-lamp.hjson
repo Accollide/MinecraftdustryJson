@@ -1,0 +1,22 @@
+type: LightBlock
+fogRadius: 30
+name: Torch
+topRegion: build-torch
+lightColor: ffdd50ff
+buildVisibility: shown
+category: effect
+radius: 100
+requirements: [
+  item-coal/1
+  item-planks/1
+]
+consumes: {
+  power: {
+    capacity: 150
+    usage: 0.05
+  }
+}
+
+buildTime: 20
+research: build-redstone-block
+

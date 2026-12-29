@@ -1,0 +1,16 @@
+type: AttributeCrafter
+attribute: heat
+outputItem: item-blaze-powder/1
+buildVisibility: shown
+requirements: [
+    item-iron/20
+    item-cobblestone/30
+]
+research: build-creeper-farm
+size: 2
+consumes: {
+  liquid: {
+    liquid: liquid-lava
+    amount: 0.1
+  }
+}

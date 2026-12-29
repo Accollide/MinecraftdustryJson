@@ -1,0 +1,28 @@
+type: PowerTurret
+category: turret
+name: Wooden Sword
+buildVisibility: shown
+recoil: -15
+reload: 60
+drawer: {
+  type: DrawTurret
+  parts: [
+    {
+      type: RegionPart
+      suffix: -part
+      rotation: 45
+      y: 3
+    }
+  ]
+}
+research: core-bed
+requirements: [
+  item-planks/8
+]
+range: 25
+consumesPower: false
+shootType: {
+  speed: 2
+  lifetime: 10
+  damage: 40
+}

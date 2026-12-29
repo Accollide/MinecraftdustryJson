@@ -1,0 +1,9 @@
+type: StatusEffect
+effect: {
+  type: ParticleEffect
+  particles: 2
+  tex: minecraftdustry-shape-particle
+  colorFrom: 2cff00ff
+  spin: 1
+}
+damageMultiplier: 0.5

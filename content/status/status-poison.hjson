@@ -1,0 +1,10 @@
+type: StatusEffect
+intervalDamageTime: 60
+effect: {
+  type: ParticleEffect
+  particles: 2
+  tex: minecraftdustry-shape-particle
+  colorFrom: 2cff00ff
+  spin: 1
+}
+intervalDamage: 20

@@ -1,0 +1,10 @@
+type: StorageBlock
+name: Chest
+category: effect
+buildVisibility: shown
+itemCapacity: 256
+requirements: [
+  minecraftdustry-item-planks/24
+]
+size: 2
+research: core-bed

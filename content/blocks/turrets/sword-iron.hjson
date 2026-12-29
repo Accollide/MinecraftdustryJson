@@ -1,0 +1,29 @@
+type: PowerTurret
+name: Iron Sword
+category: turret
+buildVisibility: shown
+recoil: -15
+reload: 60
+drawer: {
+  type: DrawTurret
+  parts: [
+    {
+      type: RegionPart
+      suffix: -part
+      rotation: 45
+      y: 3
+    }
+  ]
+}
+research: sword-stone
+requirements: [
+  item-planks/2
+  item-iron/8
+]
+range: 25
+consumesPower: false
+shootType: {
+  speed: 2
+  lifetime: 10
+  damage: 70
+}

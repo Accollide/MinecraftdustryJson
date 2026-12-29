@@ -1,0 +1,5 @@
+type: Wall
+size: 1
+buildVisibility: shown
+category: effect
+name: Reset Floor

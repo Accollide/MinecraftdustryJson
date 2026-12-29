@@ -1,0 +1,14 @@
+type: Conveyor
+name: Wooden Conveyor
+catagory: distribution
+health: 30
+speed: 0.03
+//#research: 
+//#researchCostMultiplier: 1
+junctionReplacement: build-junction-wood
+bridgeReplacement: build-iron-bridge
+buildVisibility: shown
+requirements: [
+  item-planks/1
+]
+research: core-bed

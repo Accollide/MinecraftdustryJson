@@ -1,0 +1,41 @@
+type: UnitFactory
+buildVisibility: shown
+plans: [
+  {
+    type: UnitPlan
+    unit: minecraftdustry-unit-skeleton
+    time: 1800
+    requirements: [
+      {}
+    ]
+  }
+  {
+    unit: minecraftdustry-unit-phantom
+    time: 3600
+    requirements: [
+      {}
+    ]
+  }
+  {
+    unit: minecraftdustry-unit-creeper
+    time: 3600
+    requirements: [
+      {}
+    ]
+  }
+  {
+    unit: minecraftdustry-unit-blaze
+    time: 3600
+    requirements: [
+      {}
+    ]
+  }
+  {
+    unit: minecraftdustry-unit-zombie
+    time: 1200
+    requirements: [
+      {}
+    ]
+  }
+]
+size: 2

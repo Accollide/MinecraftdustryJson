@@ -1,0 +1,10 @@
+type: Wall
+size: 1
+health: 280
+buildVisibility: shown
+category: defense
+name: Wooden Wall
+requirements:[
+    item-planks/4
+]
+research: core-bed

@@ -1,0 +1,14 @@
+type: StackConveyor
+catagory: distribution
+health: 30
+speed: 0.05
+//#research: 
+//#researchCostMultiplier: 1
+//#junctionReplacement: junction-zinc
+buildVisibility: shown
+itemCapacity: 64
+requirements: [
+  item-planks/4
+  item-iron/2
+]
+research: conveyor-iron

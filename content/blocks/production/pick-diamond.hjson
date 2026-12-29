@@ -1,0 +1,26 @@
+type: Drill
+name: Diamond Pickaxe
+tier: 5
+category: production
+buildVisibility: shown
+size:2
+hardnessDrillMultiplier: 45
+drillTime: 150
+drawMineItem: false
+blockedItems: [
+    item-gravel
+    item-sand
+]
+requirements: [
+    item-diamond/6
+    item-planks/4
+]
+consumes: {
+  liquid: {
+    liquid: water
+    amount: 0.2
+    optional: true
+  }
+}
+liquidBoostIntensity: 1.7
+research: pick-iron

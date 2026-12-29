@@ -1,0 +1,16 @@
+type: AttributeCrafter
+attribute: sand
+outputItem: item-gunpowder/1
+buildVisibility: shown
+size: 3
+consumes: {
+  liquid: {
+    liquid: water
+    amount: 0.3
+  }
+}
+research: build-chicken-farm
+requirements: [
+    item-iron/18
+    item-cobblestone/256
+]

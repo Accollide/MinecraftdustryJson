@@ -1,0 +1,27 @@
+type: Drill
+name: Stone Pickaxe
+tier: 3
+category: production
+buildVisibility: shown
+size: 2
+hardnessDrillMultiplier: 150
+drillTime: 500
+liquidBoostIntensity: 1
+drawMineItem: false
+blockedItems: [
+    item-gravel
+    item-sand
+]
+requirements:[
+    item-planks/4
+    item-cobblestone/6
+]
+consumes: {
+  liquid: {
+    liquid: water
+    amount: 0.08
+    optional: true
+  }
+}
+liquidBoostIntensity: 1.3
+research: pick-wood

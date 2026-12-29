@@ -1,0 +1,24 @@
+type: mech
+drawBuildBeam: false
+drawCell: false
+name: Skelton
+drawMineBeam: false
+weapons: [
+  {
+    reload: 180
+    bullet: {
+      type: BasicBulletType
+      rotationOffset: 45
+      sprite: minecraftdustry-item-arrow
+      width: 15
+      height: 15
+      shrinkY: 0
+      speed: 6
+      damage: 40
+    }
+    alternate: false
+    mirror: false
+  }
+]
+health: 200
+speed: 0.3

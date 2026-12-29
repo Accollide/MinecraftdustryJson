@@ -1,0 +1,26 @@
+type: Drill
+name: Wooden Pickaxe
+tier: 2
+drillTime: 800
+drillHardnessMultiplier: 250
+liquidBoostIntensity: 1
+category: production
+buildVisibility: shown
+size: 2
+drawMineItem: false
+blockedItems: [
+    item-gravel
+    item-sand
+]
+requirements:[
+    item-planks/8
+]
+consumes: {
+  liquid: {
+    liquid: water
+    amount: 0.04
+    optional: true
+  }
+}
+liquidBoostIntensity: 1.2
+research: axe-wood

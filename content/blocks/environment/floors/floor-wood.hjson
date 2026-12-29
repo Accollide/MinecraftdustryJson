@@ -1,0 +1,11 @@
+type: Floor
+name: Wooden floor
+drawEdgeOut: false
+drawEdgeIn: false
+variants: 1
+
+attributes: {
+  heat: 0.1
+  water: 1.2
+  sand: 0
+}

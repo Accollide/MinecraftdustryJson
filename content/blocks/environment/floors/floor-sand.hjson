@@ -1,0 +1,13 @@
+type: Floor
+name: Sand floor
+variants: 1
+itemDrop: item-sand
+
+drawEdgeOut: false
+drawEdgeIn: false
+
+attributes: {
+  heat: 0.6
+  water: 0.8
+  sand: 0.4
+}

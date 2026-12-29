@@ -1,0 +1,11 @@
+type: Floor
+name: Deepslate Floor
+variants: 1
+
+drawEdgeOut: false
+drawEdgeIn: false
+attributes: {
+  heat: 0.6
+  water: 0.5
+  sand: 1.3
+}

@@ -1,0 +1,44 @@
+type: MultiRecipeCrafter
+name: Furnace
+size: 2
+buildVisibility: shown
+category: crafting
+research: build-crafting-table
+type: MultiRecipeCrafter
+recipes: [
+  {
+    output: [
+      item-iron/1
+    ]
+    input: [
+      item-coal/1
+      item-raw-iron/1
+    ]
+  }
+  {
+    output: [
+      item-glass/1
+    ]
+    input: [
+      item-sand/1
+      item-coal/1
+    ]
+  }
+]
+drawer: {
+  type: DrawMulti
+  drawers: [
+    {}
+    {
+      type: DrawBlockParts
+      parts: [
+        {
+          type: RegionPart
+          outline: false
+          suffix: -part
+          rotation: 90
+        }
+      ]
+    }
+  ]
+}

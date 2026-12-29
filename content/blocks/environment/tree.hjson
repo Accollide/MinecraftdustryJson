@@ -1,0 +1,8 @@
+type: TreeBlock
+buildVisibility: shown
+size: 1
+itemDrop: item-planks
+attribute: sand
+attributes: {
+  sand: 1.5
+}

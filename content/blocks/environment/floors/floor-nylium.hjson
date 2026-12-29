@@ -1,0 +1,11 @@
+type: Floor
+name: Nylium
+drawEdgeOut: false
+drawEdgeIn: false
+variants: 1
+
+attributes: {
+  heat: 0.7
+  water: 0.6
+  sand: 0
+}

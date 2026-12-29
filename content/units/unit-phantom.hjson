@@ -1,0 +1,117 @@
+name: Phantom
+health: 200
+drawCell: false
+flying: true
+parts: [
+  {
+    type: RegionPart
+    outline: false
+    suffix: -wing1
+    x: 4
+    y: 4
+    children: [
+      {
+        type: RegionPart
+        outline: false
+        suffix: -wing2
+        x: 7.8
+        progress: {
+          type: life
+          ops: [
+            {
+              op: curve
+              interp: zero
+            }
+            {
+              op: add
+              amount: 0.5
+            }
+            {
+              op: sin
+              scl: 25
+              mag: 0.5
+            }
+          ]
+        }
+        growProgress: {
+          type: life
+          ops: [
+            {
+              op: curve
+              interp: zero
+            }
+            {
+              op: add
+              amount: 0.5
+            }
+            {
+              op: sin
+              scl: 25
+              mag: 0.5
+            }
+          ]
+        }
+        growX: -0.4
+        moveX: -4
+      }
+    ]
+    mirror: true
+    growX: -0.3
+    growProgress: {
+      type: life
+      ops: [
+        {
+          op: curve
+          interp: zero
+        }
+        {
+          op: add
+          amount: 0.5
+        }
+        {
+          op: sin
+          scl: 25
+          mag: 0.5
+        }
+      ]
+    }
+    progress: {
+      type: life
+      ops: [
+        {
+          op: curve
+          interp: zero
+        }
+        {
+          op: add
+          amount: 0.5
+        }
+        {
+          op: sin
+          scl: 25
+          mag: 0.5
+        }
+      ]
+    }
+    moveX: -0.39
+  }
+]
+engines: []
+controller: FlyingAI
+circleTarget: true
+rotateSpeed: 3
+speed: 2
+range: 15
+maxRange: 15
+weapons: [
+  {
+    reload: 300
+    x: 0
+    bullet: {
+      type: BasicBulletType
+      damage: 90
+      speed: 0
+      lifetime: 30
+    }
+  }
+]

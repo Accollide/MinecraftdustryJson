@@ -1,0 +1,8 @@
+type: StaticWall
+name: Crimson Stem
+variants: 1
+itemDrop: item-planks
+attribute: sand
+attributes: {
+  sand: 0.5
+}

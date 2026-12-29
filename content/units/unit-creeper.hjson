@@ -1,0 +1,23 @@
+name: Creeper
+type: mech
+weapons: [
+  {
+    reload: 1
+    bullet: {
+      type: ExplosionBulletType
+      damage: 480
+      knockback: 5
+      impact: true
+      splashDamage: 480
+      splashDamageRadius: 44
+      fragBullet: {
+        type: RailBulletType
+        knockback: 25
+        impact: true
+      }
+      fragRandomSpread: 0
+      fragSpread: 18
+      fragBullets: 20
+    }
+  }
+]

@@ -1,0 +1,26 @@
+type: MultiRecipeCrafter
+name: Fletching Table
+size: 2
+buildVisibility: shown
+category: crafting
+research: build-crafting-table
+recipes: [
+  {
+    input: [
+      item-arrow/4
+      item-diamond/1
+    ]
+    output: [
+      item-diamond-arrow/1
+    ]
+  }
+  {
+    input: [
+      item-arrow/2
+      item-iron/1
+    ]
+    output: [
+      item-iron-arrow/1
+    ]
+  }
+]
