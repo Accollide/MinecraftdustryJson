@@ -1,6 +1,6 @@
 name: "minecraftdustry"
 displayName: "Minecraftdustry"
-description: "Minecraft mod content release. Does not actually contain any maps yet. I have a forum for this on the mindustry discord if you want to check it out and see what im working on, suggest features or changes, help with mapping (please), see what I have planned, give feedback or just chill. \n Note existing some existing content WILL break when I switch dependencies from hjson++ to multicrafter for several reasons. \n https://discord.com/channels/391020510269669376/1583721832463470722 \n"
+description: "Minecraft mod content release. 2/13 maps done. I have a forum for this on the mindustry discord if you want to check it out and see what im working on, suggest features or changes, help with mapping (please), see what I have planned, give feedback or just chill. \n Note existing some existing content WILL break when I switch dependencies from hjson++ to multicrafter for several reasons. \n https://discord.com/channels/391020510269669376/1583721832463470722 \n"
 author: "EchoSlayer"
 minGameVersion: "136"
 version: "0.1"
