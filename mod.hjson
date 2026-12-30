@@ -4,5 +4,5 @@ description: "Minecraft mod content release. Does not actually contain any maps 
 author: "EchoSlayer"
 minGameVersion: "136"
 version: "0.1"
-hideBrowser: true
+hideBrowser: false
 dependencies: ["hjsonpp"]
