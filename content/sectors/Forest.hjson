@@ -1,0 +1,6 @@
+sector: 11
+planet: Overworld
+difficulty: 1
+captureWave: 31
+alwaysUnlocked: false
+research: Tutorial
