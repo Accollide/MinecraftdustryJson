@@ -4,3 +4,5 @@ difficulty: 1
 captureWave: 11
 alwaysUnlocked: true
 research: core-bed
+allowLaunchLoadout: true
+overrideLaunchDefaults: true
