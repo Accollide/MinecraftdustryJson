@@ -1,0 +1,10 @@
+type: OverdriveProjector
+buildVisibility: shown
+size: 2
+name: Enchanting Table
+speedBoostPhase: 0
+requirements: [
+  item-diamond/10
+  item-obsidian/30
+]
+research: build-anvil
