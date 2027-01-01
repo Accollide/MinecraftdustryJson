@@ -3,9 +3,9 @@ name: Stone Bricks
 variants: 1
 drawEdgeOut: false
 drawEdgeIn: false
-
+//0.1 = 40%
 attributes: {
-  heat: -0.85
-  water: -0.8
-  sand: 0.15
+  heat: -0.15
+  water: -0.22
+  sand: 0.08
 }

@@ -5,8 +5,9 @@ variants: 1
 itemDrop: item-obsidian
 drawEdgeOut: false
 drawEdgeIn: false
+//0.1 = 40%
 attributes: {
-  heat: -0.2
-  water: -0.9
-  sand: 0
+  heat: -0.08
+  water: -0.23
+  sand: 0.11
 }

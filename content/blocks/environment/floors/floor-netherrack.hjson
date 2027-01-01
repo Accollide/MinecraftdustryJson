@@ -3,9 +3,9 @@ name: Netherrack Floor
 variants: 1
 drawEdgeOut: false
 drawEdgeIn: false
-
+//0.1 = 40%
 attributes: {
-  heat: 0.4
-  water: -0.6
+  heat: 0.251
+  water: -0.28
   sand: -1
 }

@@ -3,9 +3,9 @@ name: Iron Floor
 drawEdgeOut: false
 drawEdgeIn: false
 variants: 1
-
+//0.1 = 40%
 attributes: {
   heat: -1
   water: -1
-  sand: -0.8
+  sand: -0.27
 }

@@ -3,9 +3,9 @@ name: Grass
 drawEdgeOut: false
 drawEdgeIn: false
 variants: 1
-
+//0.1 = 40%
 attributes: {
-  heat: -0.9
+  heat: -0.22
   water: 0.3
   sand: -1
 }

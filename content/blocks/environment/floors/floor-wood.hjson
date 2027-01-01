@@ -3,9 +3,9 @@ name: Wooden floor
 drawEdgeOut: false
 drawEdgeIn: false
 variants: 1
-
+//0.1 = 40%
 attributes: {
-  heat: -0.95
-  water: 0.2
+  heat: -0.25
+  water: 0.05
   sand: -1
 }

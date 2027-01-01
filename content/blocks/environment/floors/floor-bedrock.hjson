@@ -3,7 +3,7 @@ name: Bedrock
 drawEdgeOut: false
 drawEdgeIn: false
 variants: 1
-
+//0.1 = 40%
 attributes: {
   heat: -1
   water: -1

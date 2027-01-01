@@ -3,9 +3,9 @@ name: Nylium
 drawEdgeOut: false
 drawEdgeIn: false
 variants: 1
-
+//0.1 = 40%
 attributes: {
-  heat: -0.3
-  water: -0.3
-  sand: -1
+  heat: 1.02
+  water: -0.12
+  sand: 0.03
 }

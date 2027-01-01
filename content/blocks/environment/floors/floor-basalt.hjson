@@ -4,3 +4,4 @@ variants: 1
 itemDrop: item-cobblestone
 drawEdgeOut: false
 drawEdgeIn: false
+//0.1 = 40%

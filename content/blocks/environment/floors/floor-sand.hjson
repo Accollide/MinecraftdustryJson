@@ -5,9 +5,9 @@ itemDrop: item-sand
 
 drawEdgeOut: false
 drawEdgeIn: false
-
+//0.1 = 40%
 attributes: {
-  heat: -0.7
-  water: -0.2
-  sand: -0.7
+  heat: -0.17
+  water: -0.02
+  sand: -0.12
 }
