@@ -1,5 +1,5 @@
 
-Events.on(ClientLoadEvent, e => {
+Events.on(WorldLoadEvent, event => { 
     // Runs once when the Mindustry client finishes loading
 
 //code for damaging tools
