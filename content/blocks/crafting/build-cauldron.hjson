@@ -1,5 +1,6 @@
 type: MultiRecipeCrafter
 name: Cauldron
+description: uses potions to tip arrows
 category: crafting
 recipes: [
   {

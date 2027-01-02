@@ -1,5 +1,6 @@
 type: ConsumeGenerator
 name: Redstone Block
+description: indefinitely outputs a minor amount of power
 category: power
 requirements: [
     item-redstone/24

@@ -1,5 +1,6 @@
 type: Conveyor
 name: Redstone Wire
+description: Moves power from place to place. Requires a tiny bit of power
 conductivePower: true
 itemCapacity: 1
 buildVisibility: shown

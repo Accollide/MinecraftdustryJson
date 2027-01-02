@@ -1,6 +1,7 @@
 type: StackConveyor
 catagory: distribution
 health: 30
+description: Conveys large amounts of items at once.
 speed: 0.05
 //#research: 
 //#researchCostMultiplier: 1

@@ -1,4 +1,5 @@
 type: RegenProjector
+description: Repairs buildings arount it. Needs iron to function.
 size: 2
 name: Anvil
 buildVisibility: shown

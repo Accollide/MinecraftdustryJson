@@ -1,4 +1,5 @@
 type: BufferedItemBridge
+description: Conveys items over walls.
 buildVisibility: shown
 name: Iron Bridge
 range: 3

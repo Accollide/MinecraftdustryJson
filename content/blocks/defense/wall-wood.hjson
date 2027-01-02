@@ -1,4 +1,5 @@
 type: Wall
+description: unarmored wall.
 size: 1
 health: 280
 buildVisibility: shown

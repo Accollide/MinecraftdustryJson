@@ -1,5 +1,6 @@
 type: ShockMine
 buildVisibility: shown
+description: blows up when touched.
 category: effect
 health: 50
 baseExplosiveness: 50

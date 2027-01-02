@@ -1,5 +1,6 @@
 type: Wall
 size: 1
+description: Digs up floors.
 buildVisibility: shown
 category: effect
 name: Reset Floor

@@ -1,4 +1,5 @@
 type: Wall
+description: very well-armored wall
 size: 1
 health: 970
 armor: 12

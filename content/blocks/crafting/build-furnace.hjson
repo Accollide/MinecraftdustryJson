@@ -1,5 +1,6 @@
 type: MultiRecipeCrafter
 name: Furnace
+description: Smelts ores
 size: 2
 buildVisibility: shown
 category: crafting

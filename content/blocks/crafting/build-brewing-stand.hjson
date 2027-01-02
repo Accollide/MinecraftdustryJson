@@ -1,5 +1,6 @@
 type: MultiRecipeCrafter
 category: crafting
+description: Brews potions
 recipes: [
   {
     input: [

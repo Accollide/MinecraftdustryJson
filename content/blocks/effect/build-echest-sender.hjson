@@ -1,5 +1,6 @@
 type: LaunchPad
 size: 3
+description: send items to other sectors.
 name: Ender Chest (sender)
 buildVisibility: shown
 itemCapacity: 100

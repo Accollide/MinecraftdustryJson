@@ -1,4 +1,5 @@
 type: LiquidRouter
+description: Routs liquids equally
 name: Iron Liquid Router
 buildVisibility: shown
 requirements: [

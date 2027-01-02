@@ -1,5 +1,6 @@
 type: LandingPad
 size: 3
+description: Recive items from other sectors.
 consumeLiquidAmount: 0
 buildVisibility: shown
 research: build-echest-sender

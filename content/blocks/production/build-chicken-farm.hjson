@@ -1,5 +1,6 @@
 type: AttributeCrafter
 attribute: water
+description: outputs feathers. idk, what am I supposed to put here? thats all it does.
 outputItem: item-feather/1
 buildVisibility: shown
 size: 2

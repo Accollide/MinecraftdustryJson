@@ -1,8 +1,9 @@
 type: StorageBlock
 name: Chest
+description: Stores items
 category: effect
 buildVisibility: shown
-itemCapacity: 256
+itemCapacity: 512
 requirements: [
   minecraftdustry-item-planks/24
 ]

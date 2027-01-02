@@ -1,4 +1,5 @@
 type: Wall
+description: useless
 size: 1
 buildVisibility: shown
 category: defense

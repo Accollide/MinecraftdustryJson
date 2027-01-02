@@ -1,6 +1,7 @@
 type: OverdriveProjector
 buildVisibility: shown
 size: 2
+description: Boosts effectiveness of nearby buildings. Moderatly expensive
 name: Enchanting Table
 speedBoostPhase: 0
 requirements: [

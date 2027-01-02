@@ -1,11 +1,12 @@
 type: LightBlock
 category: power
+description: lights up a large area.
 fogRadius: 30
 name: Redstone Lamp
 topRegion: build-torch
 lightColor: ffdd50ff
 buildVisibility: shown
-category: effect
+category: power
 radius: 100
 requirements: [
   item-coal/1

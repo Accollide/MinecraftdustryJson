@@ -1,6 +1,7 @@
 type: LightBlock
 fogRadius: 30
 name: Torch
+description: lights up the area around it.
 topRegion: build-torch
 lightColor: ffdd50ff
 buildVisibility: shown

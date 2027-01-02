@@ -1,6 +1,6 @@
 type: Wall
 size: 1
-description: Mines blocks adjacent to it. IMPORTANT NOTE: This blocks functions are done by world logic and WILL NOT WORK without the world logic unitl I get the mod moved over to a java mod. You can find the world logic in your schems under the name minecraftdustry Mining Logic v2.3
+description: Mines blocks adjacent to it. Has a bit more range.
 buildVisibility: shown
 category: effect
 name: mine blocks (medium)

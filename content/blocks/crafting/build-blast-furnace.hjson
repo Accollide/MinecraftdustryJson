@@ -1,5 +1,6 @@
 type: MultiRecipeCrafter
 name: Blast Furnace
+description: Only smelts ore, but far more efficiant than a normal furnace.
 size: 2
 buildVisibility: shown
 category: crafting

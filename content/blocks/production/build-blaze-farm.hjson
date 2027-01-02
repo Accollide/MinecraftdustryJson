@@ -1,5 +1,6 @@
 type: AttributeCrafter
 attribute: heat
+description: uses lava and heat to produce blaze powder
 outputItem: item-blaze-powder/1
 buildVisibility: shown
 requirements: [

@@ -1,5 +1,6 @@
 type: MultiRecipeCrafter
 name: Fletching Table
+description: Upgrades arrows
 size: 2
 buildVisibility: shown
 category: crafting

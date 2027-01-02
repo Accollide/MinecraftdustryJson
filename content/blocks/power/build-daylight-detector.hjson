@@ -1,5 +1,6 @@
 type: SolarGenerator
 powerProduction: 0.1
+description: Produces a moderate amount power during the day.
 name: Daylight Detector
 category: power
 buildVisibility: shown

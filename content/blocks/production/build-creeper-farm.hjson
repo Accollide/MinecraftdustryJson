@@ -1,5 +1,6 @@
 type: AttributeCrafter
 attribute: sand
+description: uses water to ou
 outputItem: item-gunpowder/1
 buildVisibility: shown
 size: 3

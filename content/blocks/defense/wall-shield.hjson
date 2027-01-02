@@ -1,6 +1,7 @@
 type: Wall
 size: 2
-chanceDeflect: 5
+description: Deflects bullets.
+chanceDeflect: 18
 health: 990
 armor: 4
 requirements: [

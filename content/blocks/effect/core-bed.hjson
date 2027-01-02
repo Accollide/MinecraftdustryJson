@@ -1,4 +1,5 @@
 name: Bed
+description: Your spawn point. If your bed is destroyed, you lose.
 type: CoreBlock
 isFirstTier: true
 squareSprite: false

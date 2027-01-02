@@ -1,4 +1,5 @@
 type: Wall
+description: a well-fortified wall
 size: 1
 health: 600
 armor: 3

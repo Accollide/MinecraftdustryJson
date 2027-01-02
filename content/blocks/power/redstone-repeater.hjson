@@ -1,11 +1,18 @@
 type: BeamNode
 range: 2
+description: crosses power over 1-block. requires a bit of power
 name: Redstone Repeater
 buildVisibility: shown
 laserColor2: b10000ff
 research: redstone-wire
 requirements: [
-  item-redstone/4
+  item-redstone/6
   item-cobblestone/8
 ]
 category: power
+consumes: {
+  power: {
+    capacity: 0.01
+    usage: 0.003
+  }
+}

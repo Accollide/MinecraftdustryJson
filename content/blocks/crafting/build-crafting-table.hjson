@@ -1,5 +1,6 @@
 type: MultiRecipeCrafter
 name: Crafting Table
+description: Crafts a varity of important items.
 size: 2
 buildVisibility: shown
 category: crafting

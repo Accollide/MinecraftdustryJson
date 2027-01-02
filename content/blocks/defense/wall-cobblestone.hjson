@@ -1,4 +1,5 @@
 type: Wall
+description: lightly reinforced wall
 size: 1
 buildVisibility: shown
 health: 360

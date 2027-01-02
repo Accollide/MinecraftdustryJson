@@ -1,5 +1,5 @@
 type: UnitFactory
-buildVisibility: shown
+buildVisibility: sandboxOnly
 plans: [
   {
     type: UnitPlan
