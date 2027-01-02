@@ -1,4 +1,4 @@
- var woodPick = null;
+ /*var woodPick = null;
  var woodAxe = null;
  var woodShovel = null;
 //HOW am i so DUMB
