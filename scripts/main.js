@@ -1,5 +1,5 @@
 
-Events.on(WorldLoadEvent, event => { 
+//Events.on(WorldLoadEvent, event => { 
     // Runs once when the Mindustry client finishes loading
 
 //code for damaging tools
@@ -98,4 +98,4 @@ t = Vars.world.tile(x,y);
     t.setBlock(Blocks.air);
 }
 }
-});
+//});
