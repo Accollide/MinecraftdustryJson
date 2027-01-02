@@ -72,7 +72,7 @@
 
 
 
-/*
+
 //YES, i am WELL AWARE this starts on the game load and does not ever stop.
     var task = Timer.schedule(() => {
     if(!Vars.state.isPaused()) {
@@ -138,5 +138,5 @@ t = Vars.world.tile(x,y);
     t.setBlock(Blocks.air);
 }
 }
-*/
+
 });
