@@ -1,24 +1,79 @@
+ var woodPick = null;
+ var woodAxe = null;
+ var woodShovel = null;
+//HOW am i so DUMB
+ var stonePick = null;
+ var stoneAxe = null;
+ var stoneShovel = null;
+
+ var ironPick = null;
+ var ironAxe = null;
+ var ironShovel = null;
+
+ var diamondPick = null;
+ var diamondAxe = null;
+ var diamondShovel = null;
+
+ var deepslateWall = null;
+ var stoneWall = null;
+ var netherrackWall = null;
+ var grassWall = null;
+ var bedrockWall = null;
+ var blackstoneWall = null;
+ var endstoneWall = null;
+ var basaltWall = null;
+
+
+ var mSmallX = null;
+ var mSmall = null;
+ var mMedium = null;
+ var mLarge = null;
 
 //Events.on(WorldLoadEvent, event => { 
     // Runs once when the Mindustry client finishes loading
 
+    Events.on(ClientLoadEvent, event => {
+   
+
 //code for damaging tools
 //but based on the nams, its lit not hard to guess
-var woodPick = Vars.content.block("minecraftdustry-pick-wood");
-var woodAxe = Vars.content.block("minecraftdustry-axe-wood");
-var woodShovel = Vars.content.block("minecraftdustry-shovel-wood");
+ woodPick = Vars.content.block("minecraftdustry-pick-wood");
+ woodAxe = Vars.content.block("minecraftdustry-axe-wood");
+ woodShovel = Vars.content.block("minecraftdustry-shovel-wood");
 //HOW am i so DUMB
-var stonePick = Vars.content.block("minecraftdustry-pick-stone");
-var stoneAxe = Vars.content.block("minecraftdustry-axe-stone");
-var stoneShovel = Vars.content.block("minecraftdustry-shovel-stone");
+ stonePick = Vars.content.block("minecraftdustry-pick-stone");
+ stoneAxe = Vars.content.block("minecraftdustry-axe-stone");
+ stoneShovel = Vars.content.block("minecraftdustry-shovel-stone");
 
-var ironPick = Vars.content.block("minecraftdustry-pick-iron");
-var ironAxe = Vars.content.block("minecraftdustry-axe-iron");
-var ironShovel = Vars.content.block("minecraftdustry-shovel-iron");
+ ironPick = Vars.content.block("minecraftdustry-pick-iron");
+ ironAxe = Vars.content.block("minecraftdustry-axe-iron");
+ ironShovel = Vars.content.block("minecraftdustry-shovel-iron");
 
-var diamondPick = Vars.content.block("minecraftdustry-pick-diamond");
-var diamondAxe = Vars.content.block("minecraftdustry-axe-diamond");
-var diamondShovel = Vars.content.block("minecraftdustry-shovel-diamond");
+ diamondPick = Vars.content.block("minecraftdustry-pick-diamond");
+ diamondAxe = Vars.content.block("minecraftdustry-axe-diamond");
+ diamondShovel = Vars.content.block("minecraftdustry-shovel-diamond");
+
+ deepslateWall = Vars.content.block("minecraftdustry-wall-env-deepslate");
+ stoneWall = Vars.content.block("minecraftdustry-wall-env-stone");
+ netherrackWall = Vars.content.block("minecraftdustry-wall-env-netherrack");
+ grassWall = Vars.content.block("minecraftdustry-wall-env-grass");
+ bedrockWall = Vars.content.block("minecraftdustry-wall-env-bedrock");
+ blackstoneWall = Vars.content.block("minecraftdustry-wall-env-blackstone");
+ endstoneWall = Vars.content.block("minecraftdustry-wall-env-endstone");
+ basaltWall = Vars.content.block("minecraftdustry-wall-env-basalt");
+
+
+ mSmallX = Vars.content.block("minecraftdustry-build-mine-block-wood");
+ mSmall = Vars.content.block("minecraftdustry-build-mine-block");
+ mMedium = Vars.content.block("minecraftdustry-build-mine-block2");
+ mLarge = Vars.content.block("minecraftdustry-build-mine-block3");
+
+
+
+
+
+
+});
 //YES, i am WELL AWARE this starts on the game load and does not ever stop.
     var task = Timer.schedule(() => {
     if(!Vars.state.isPaused()) {
@@ -36,20 +91,6 @@ Vars.world.build(x,y).damage(dmg)
 //code for mining blocks.
 //again, not hard to figure out
 
-let deepslateWall = Vars.content.block("minecraftdustry-wall-env-deepslate");
-let stoneWall = Vars.content.block("minecraftdustry-wall-env-stone");
-let netherrackWall = Vars.content.block("minecraftdustry-wall-env-netherrack");
-let grassWall = Vars.content.block("minecraftdustry-wall-env-grass");
-let bedrockWall = Vars.content.block("minecraftdustry-wall-env-bedrock");
-let blackstoneWall = Vars.content.block("minecraftdustry-wall-env-blackstone");
-let endstoneWall = Vars.content.block("minecraftdustry-wall-env-endstone");
-let basaltWall = Vars.content.block("minecraftdustry-wall-env-basalt");
-
-
-var mSmallX = Vars.content.block("minecraftdustry-build-mine-block-wood");
-var mSmall = Vars.content.block("minecraftdustry-build-mine-block");
-var mMedium = Vars.content.block("minecraftdustry-build-mine-block2");
-var mLarge = Vars.content.block("minecraftdustry-build-mine-block3");
 
 Events.on(EventType.BlockBuildEndEvent, event => {
 Vars.world.tiles.eachTile(t => { if(t.block() == mSmallX) mineSmall(t.x,t.y)});
