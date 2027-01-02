@@ -133,7 +133,7 @@ removeBlock(x,y-2);
 Vars.world.tile(x,y).setBlock(Blocks.air);
 }
 function removeBlock(x,y) {
-t = Vars.world.tile(x,y);
+var t = Vars.world.tile(x,y);
  if(t.block() == deepslateWall || t.block() == basaltWall || t.block() == stoneWall || t.block() == netherrackWall || t.block() == grassWall || t.block() == blackstoneWall || t.block() == endstoneWall) {
     t.setBlock(Blocks.air);
 }
