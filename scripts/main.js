@@ -1,3 +1,7 @@
+
+Events.on(ClientLoadEvent, e => {
+    // Runs once when the Mindustry client finishes loading
+
 //code for damaging tools
 //but based on the nams, its lit not hard to guess
 woodPick = Vars.content.block("minecraftdustry-pick-wood");
@@ -94,3 +98,4 @@ t = Vars.world.tile(x,y);
     t.setBlock(Blocks.air);
 }
 }
+});
