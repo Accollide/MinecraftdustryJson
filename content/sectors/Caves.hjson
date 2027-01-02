@@ -1,0 +1,8 @@
+sector: 8
+planet: Overworld
+difficulty: 2
+captureWave: 31
+alwaysUnlocked: false
+research: Forest
+allowLaunchLoadout: true
+overrideLaunchDefaults: true
