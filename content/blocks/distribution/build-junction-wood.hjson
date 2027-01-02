@@ -3,9 +3,9 @@ name: Wooden Junction
 catagory: distribution
 health: 30
 speed: 0.09
-//#research: 
+research: conveyor-wood
 //#researchCostMultiplier: 1
-//#junctionReplacement: junction-zinc
+//#junctionReplacement: junction-zinc < freaking legacy crud
 buildVisibility: shown
 requirements: [
   item-planks/4

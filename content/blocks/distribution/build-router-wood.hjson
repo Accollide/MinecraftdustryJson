@@ -4,4 +4,4 @@ description: Equally distributes items.
 requirements: [
     item-planks/4
 ]
-research: junction-wood
+research: build-junction-wood
